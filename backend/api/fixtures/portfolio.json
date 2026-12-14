@@ -1,0 +1,57 @@
+[
+  {
+    "model": "api.project",
+    "pk": 1,
+    "fields": {
+      "title": "Portfolio-Webanwendung",
+      "tag": "Full-Stack Web App",
+      "description": "Portfolio mit Django-Backend, REST-API und dynamischer Projektdarstellung.",
+      "image_url": "/static/assets/Modernes Bewerbungs-Portfolio.jpeg",
+      "tech_stack": "Python, Django, Django REST Framework, SQLite, HTML, CSS, JavaScript"
+    }
+  },
+  {
+    "model": "api.project",
+    "pk": 2,
+    "fields": {
+      "title": "Custom Manga Loader",
+      "tag": "C# / Game Modding",
+      "description": "C#-Mod zum Laden eigener Manga-Texturen in einem Unity-Spiel.",
+      "image_url": "",
+      "tech_stack": "C#, Unity"
+    }
+  },
+  {
+    "model": "api.project",
+    "pk": 3,
+    "fields": {
+      "title": "Custom Dakimakura Loader",
+      "tag": "C# / Game Modding",
+      "description": "C#-Mod zum Ersetzen von Spieltexturen und Erzeugen passender Shop-Symbole.",
+      "image_url": "",
+      "tech_stack": "C#, Unity"
+    }
+  },
+  {
+    "model": "api.project",
+    "pk": 4,
+    "fields": {
+      "title": "Bank-System",
+      "tag": "Python / Übungsprojekt",
+      "description": "Python-Übungsprojekt mit Konten, Personen und Überweisungen.",
+      "image_url": "",
+      "tech_stack": "Python, OOP"
+    }
+  },
+  {
+    "model": "api.project",
+    "pk": 5,
+    "fields": {
+      "title": "Clicker Game",
+      "tag": "Python Desktop App",
+      "description": "Mein erstes Python-Spielprojekt.",
+      "image_url": "",
+      "tech_stack": "Python"
+    }
+  }
+]

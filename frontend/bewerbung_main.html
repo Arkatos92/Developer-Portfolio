@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mein Portfolio & Bewerbung</title>
+    <!-- Verbindung zur CSS-Datei -->
+    <link rel="stylesheet" href="/static/bewerbung_main_style.css">
+</head>
+<body>
+
+    <div class="cursor-glow"></div>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Andre Waltnitzki</div>
+            <ul class="nav-links">
+                <li><a href="#about">Über mich</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projekte</a></li>
+                <li><a href="#contact">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section (Startbereich) -->
+       <section id="hero" class="hero-section">
+    <div class="hero-container">
+        <!-- Text-Bereich -->
+        <div class="hero-content">
+            <h1>Hallo, ich bin <span class="highlight">Andre Waltnitzki</span></h1>
+            <h2>Angehender Fachinformatiker für Anwendungsentwicklung</h2>
+            <p>
+                Ich absolviere seit Februar 2026 eine Umschulung bei der TEACH GmbH &amp; Co. KG und suche einen Betrieb für mein Pflichtpraktikum in der Anwendungsentwicklung.
+            </p>
+            <p><strong>Pflichtpraktikum (1.040 Stunden):</strong><br>25.02.–27.07.2027 und 22.09.–29.10.2027</p>
+            <a href="#projects" class="btn">Projekte ansehen</a>
+        </div>
+
+        <!-- Profilbild-Bereich -->
+        <div class="hero-image">
+            <img src="/static/assets/IMG_0192.jpeg" alt="Profilbild von Andre Waltnitzki">
+        </div>
+
+    </div>
+</section>
+
+        <!-- Über mich -->
+        <section id="about" class="section">
+    <h2>Über mich</h2>
+    <p>
+        Technik und PCs faszinieren mich schon lange – vom eigenen Hardware-Setup bis hin zu komplexen Systemen. 
+        Als angehender <strong>Fachinformatiker für Anwendungsentwicklung</strong> befinde ich mich aktuell mitten in meiner Umschulung.
+    </p>
+    <p style="margin-top: 1rem;">
+        Ich stehe noch am Anfang meiner Reise und baue mein Wissen Tag für Tag weiter aus. Erste praktische Erfahrungen sammle ich 
+        unter anderem beim Modden von Videospielen – es macht mir riesigen Spaß, bestehende Logiken zu verstehen, zu erweitern und eigene Ideen umzusetzen.
+    </p>
+    <p style="margin-top: 1rem;">
+        Aus rund zehn Jahren Berufserfahrung in der Automobilproduktion bringe ich Qualitätsbewusstsein, Teamfähigkeit und technisches Verständnis mit. Mein Ziel ist es, diese Erfahrungen mit Softwareentwicklung und Prozessautomatisierung zu verbinden.
+    </p>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="section">
+    <h2>Skills & Technologien</h2>
+    <p class="section-desc">Tools und Sprachen, mit denen ich aktuell arbeite und mein Wissen ausbaue:</p>
+
+    <div class="skills-grid">
+        <div class="skill-card">
+            <div class="skill-icon">💻</div>
+            <h3>Grundlagen</h3>
+            <p>C#, Python, Java; Grundkenntnisse in HTML, JavaScript und SQL</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">⚙️</div>
+            <h3>Entwicklung & Tools</h3>
+            <p>Visual Studio, VS Code, PyCharm, GitHub</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🎮</div>
+            <h3>Praxis &amp; Projekte</h3>
+            <p>C#-Softwareerweiterungen, Python-Übungsprojekte, PC-Systemaufbau</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🚀</div>
+            <h3>Aktuelles Lernen</h3>
+            <p>Objektorientierte Programmierung (OOP), UML, erste Erfahrungen mit PlantUML</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="section">
+    <h2>Projekte & Praxis</h2>
+    <p class="section-desc">Eine Auswahl meiner eigenen Softwareprojekte und Übungsprojekte:</p>
+
+    <!-- Nur noch dieser leere Container bleibt übrig! -->
+    <div class="projects-grid" id="projects-container"></div>
+</section>
+
+<!-- Kontakt Section -->
+<section id="contact" class="section">
+    <h2>Kontakt</h2>
+    <p class="section-desc">Sie haben Fragen oder möchten sich austauschen? Schreiben Sie mir gerne!</p>
+
+    <div class="contact-box">
+        <!-- Direkte E-Mail & Kopieren -->
+        <div style="margin-bottom: 2rem;">
+            <p style="color: var(--text-muted); margin-bottom: 0.8rem;">Direkt per E-Mail kontaktieren:</p>
+            <div class="contact-actions">
+                <a href="mailto:Andrew55@outlook.de" class="btn">E-Mail schreiben</a>
+                <button id="copy-email-btn" class="btn btn-secondary">E-Mail kopieren</button>
+            </div>
+            <span id="copy-message" class="copy-status"></span>
+        </div>
+
+        <hr style="border: none; border-top: 1px solid #334155; margin: 2rem 0;">
+
+        <!-- Kontaktformular -->
+        <p style="color: var(--text-muted); margin-bottom: 1.2rem;">Alternativ können Sie eine Nachricht hinterlegen. Name, E-Mail und Nachricht werden zur Bearbeitung gespeichert.</p>
+        <form id="contact-form">
+            <input maxlength="100" aria-label="Ihr Name" type="text" id="name" placeholder="Ihr Name" required>
+            <input maxlength="254" aria-label="Ihre E-Mail-Adresse" type="email" id="email" placeholder="Ihre E-Mail-Adresse" required>
+            <textarea maxlength="4000" aria-label="Ihre Nachricht" id="message" rows="5" placeholder="Ihre Nachricht..." required></textarea>
+            <button type="submit" class="btn-primary">Nachricht senden</button>
+        </form>
+        <div id="form-status" style="margin-top: 1rem;"></div>
+    </div>
+</section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Andre Waltnitzki. Alle Rechte vorbehalten.</p>
+    </footer>
+
+    <script src="/static/bewerbung_main.js"></script>
+</body>
+</html>
