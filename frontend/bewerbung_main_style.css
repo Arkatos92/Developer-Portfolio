@@ -385,12 +385,85 @@ footer {
     transform: translateY(-2px);
     box-shadow: 0 4px 15px rgba(56, 189, 248, 0.4);
 }
-/* Gleichmäßige Projektkarten */
-.projects-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
-.project-card { justify-content: flex-start; }
-.project-image { flex-shrink: 0; height: 150px; }
-.project-content { flex: 1; display: flex; flex-direction: column; gap: .55rem; overflow-wrap: anywhere; }
-.project-content h3 { font-size: 1.15rem; line-height: 1.35; }
-.project-content p { line-height: 1.55; }
-.project-tech { margin-top: auto; padding-top: .5rem; }
-.project-placeholder { display: grid; place-items: center; background: linear-gradient(135deg, #0f172a, #233b52); color: var(--primary-color); font-family: monospace; font-size: 2.5rem; font-weight: bold; }
+/* 9. Projektkarten: einheitliches, responsives Layout */
+#projects-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+#projects-container .project-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    min-width: 0;
+}
+
+#projects-container .project-image {
+    width: 100%;
+    height: 150px;
+    flex: 0 0 150px;
+    overflow: hidden;
+}
+
+#projects-container .project-placeholder {
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, #0f172a, #233b52);
+    color: var(--primary-color);
+}
+
+#projects-container .project-placeholder span {
+    font-family: monospace;
+    font-size: 3rem;
+    line-height: 1;
+    font-weight: bold;
+}
+
+#projects-container .project-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: .55rem;
+    padding: 1.25rem;
+    overflow-wrap: anywhere;
+}
+
+#projects-container .project-tag {
+    display: block;
+    line-height: 1.4;
+    min-height: 2.8em;
+}
+
+#projects-container .project-content h3 {
+    font-size: 1.15rem;
+    line-height: 1.35;
+    min-height: 2.7em;
+}
+
+#projects-container .project-content p {
+    line-height: 1.55;
+}
+
+#projects-container .project-tech {
+    margin-top: auto;
+    padding-top: .75rem;
+}
+
+@media (max-width: 960px) {
+    #projects-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    #projects-container {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    #projects-container .project-tag,
+    #projects-container .project-content h3 {
+        min-height: 0;
+    }
+}
