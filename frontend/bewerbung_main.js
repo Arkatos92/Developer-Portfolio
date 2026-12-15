@@ -3,7 +3,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- 1. E-Mail Kopieren ---
     const copyBtn = document.getElementById('copy-email-btn');
     const copyMessage = document.getElementById('copy-message');
-    const myEmail = "Andrew55@outlook.de";
+    const myEmail = "andre.waltnitzki@outlook.de";
 
     if (copyBtn) {
         copyBtn.addEventListener('click', () => {
